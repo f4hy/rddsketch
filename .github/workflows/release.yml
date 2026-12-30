@@ -61,7 +61,7 @@ jobs:
           text = re.sub(r'(?m)^version = \".*\"', f'version = \"{version}\"', path.read_text(), count=1)
           path.write_text(text)
           "
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
           architecture: ${{ matrix.target }}
