@@ -22,7 +22,7 @@ extension-module = ["pyo3/extension-module"]
 # abi3-py311 builds against the stable ABI (matches requires-python in
 # pyproject.toml): one wheel per platform covers every Python >= 3.11
 # instead of needing a build per interpreter version.
-pyo3 = { version = "0.29", features = ["abi3-py311"] }
+pyo3 = { version = "0.30", features = ["abi3-py311"] }
 # Does the actual algorithm: a Rust port of DataDog's Go/Java DDSketch,
 # dense collapsing-store bins (matches LogCollapsingLowestDenseDDSketch),
 # plus a Java-compatible binary encoding we reuse for to_bytes/from_bytes.
